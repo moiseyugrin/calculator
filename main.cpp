@@ -2,10 +2,11 @@
 #include <string>
 using namespace std;
  
-const string VERSION = "1.0";
+const string VERSION = "9.9";
  
 double add(double a, double b) { return a + b; }
 double subtract(double a, double b) { return a - b; }
+double divide(double a, double b) { return a / b; }
  
 int main() {
     cout << "Calculator, version " << VERSION << endl;
@@ -15,6 +16,7 @@ int main() {
     cin >> a >> op >> b;
     if (op == '+') cout << add(a, b) << endl;
     else if (op == '-') cout << subtract(a, b) << endl;
+    else if (op == '/') cout << divide(a, b) << endl;
     else cout << "Unknown operation" << endl;
     return 0;
 }
