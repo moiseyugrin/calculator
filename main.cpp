@@ -2,7 +2,7 @@
 #include <string>
 using namespace std;
  
-const string VERSION = "1.0";
+const string VERSION = "9.9";
  
 double add(double a, double b) { return a + b; }
 double subtract(double a, double b) { return a - b; }
