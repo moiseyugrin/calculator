@@ -3,12 +3,13 @@
 #include <cmath>
 using namespace std;
  
-const string VERSION = "1.1";
+const string VERSION = "1.2";
  
 double add(double a, double b) { return a + b; }
 double subtract(double a, double b) { return a - b; }
 double divide(double a, double b) { return a / b; }
 double power(double a, double b) { return pow(a, b); }
+double percent(double a, double b) { return a * b / 100; }
  
 int main() {
     cout << "Calculator, version " << VERSION << endl;
@@ -20,6 +21,7 @@ int main() {
     else if (op == '-') cout << subtract(a, b) << endl;
     else if (op == '/') cout << divide(a, b) << endl;
     else if (op == '^') cout << power(a, b) << endl;
+    else if (op == '%') cout << percent(a, b) << endl;
     else cout << "Unknown operation" << endl;
     return 0;
 }
